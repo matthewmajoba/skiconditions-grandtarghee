@@ -1,0 +1,70 @@
+.village-map {
+  padding: var(--space-xl);
+}
+
+.village-map__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+}
+
+.village-map__title {
+  font-size: var(--font-sm);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.village-map__expand {
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.village-map__expand:hover {
+  color: var(--text-primary);
+}
+
+.village-map__preview {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.village-map__placeholder {
+  position: relative;
+  width: 100%;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.village-map__terrain {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 60%, rgba(34, 197, 94, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse at 70% 40%, rgba(56, 189, 248, 0.06) 0%, transparent 50%),
+    linear-gradient(135deg, #0d1829 0%, #132040 50%, #0d1829 100%);
+  opacity: 0.9;
+}
+
+.village-map__live-btn {
+  position: relative;
+  z-index: 1;
+  padding: var(--space-sm) var(--space-xl);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-xs);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--text-primary);
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+}
+
+.village-map__live-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.25);
+}

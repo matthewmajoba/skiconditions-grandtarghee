@@ -1,0 +1,46 @@
+.sun-times {
+  display: flex;
+  align-items: center;
+  padding: var(--space-lg) var(--space-xl);
+}
+
+.sun-times__item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.sun-times__icon {
+  width: 24px;
+  height: 24px;
+  margin-bottom: var(--space-xs);
+}
+
+.sun-times__icon--rise {
+  color: var(--accent-orange);
+}
+
+.sun-times__icon--set {
+  color: var(--accent-cyan);
+}
+
+.sun-times__label {
+  font-size: var(--font-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.sun-times__time {
+  font-size: var(--font-base);
+  font-weight: 700;
+}
+
+.sun-times__divider {
+  width: 1px;
+  height: 40px;
+  background: var(--bg-card-border);
+  margin: 0 var(--space-lg);
+}

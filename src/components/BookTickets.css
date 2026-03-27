@@ -1,0 +1,26 @@
+.book-tickets {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  width: 100%;
+  padding: var(--space-lg) var(--space-2xl);
+  background: var(--accent-orange);
+  color: #0b1224;
+  font-size: var(--font-base);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-glow-orange);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), filter var(--transition-fast);
+}
+
+.book-tickets:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 30px rgba(245, 158, 66, 0.3);
+  filter: brightness(1.05);
+}
+
+.book-tickets:active {
+  transform: translateY(0);
+}

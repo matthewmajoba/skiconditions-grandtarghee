@@ -1,0 +1,37 @@
+/* ============================================
+   App Layout
+   ============================================ */
+
+.app {
+  max-width: 420px;
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  background: var(--bg-primary);
+}
+
+.app__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding: 0 var(--space-lg) var(--space-lg);
+  padding-bottom: calc(64px + var(--space-3xl));
+}
+
+.app__stats {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.app__cta {
+  padding: var(--space-sm) 0;
+}
+
+/* ── Responsive: wider screens ── */
+@media (min-width: 480px) {
+  .app {
+    border-left: 1px solid var(--bg-card-border);
+    border-right: 1px solid var(--bg-card-border);
+  }
+}
